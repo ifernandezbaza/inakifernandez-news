@@ -40,6 +40,52 @@
           "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
         }
       ]
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "title": "OpenAI y Anthropic revelan debilidades en la criptografía de Internet descubiertas por sus modelos de IA y aceleran la migración postcuántica",
+          "date": "2026-12-05",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "title": "Entra en vigor en la UE la prohibición de generar deepfakes sexuales no consentidos y material de abuso sexual infantil con IA",
+          "date": "2026-12-02",
+          "url": "https://cadenaser.com/nacional/2026/12/02/entra-en-vigor-la-prohibicion-de-generar-deepfakes-sexuales-y-pornografia-infantil-con-inteligencia-artificial-cadena-ser/"
+        },
+        {
+          "title": "Los modelos GPT-6.2 Astra y GPT-6 Astra de OpenAI resuelven de forma autónoma el rango cibernético más difícil del AISI británico",
+          "date": "2026-12-01",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "title": "Google lanza MedGemma 2, su modelo abierto más avanzado para desarrolladores de IA en salud",
+          "date": "2026-12-03",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+        },
+        {
+          "title": "Google presenta Gemini 4 Live y Live Translate para voz y traducción en tiempo real más rápidas",
+          "date": "2026-12-02",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "title": "YouTube excluye la música generada completamente por IA de los pagos por suscripción",
+          "date": "2026-12-04",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        },
+        {
+          "title": "AWS presenta Trainium3SR para acelerar la inferencia de IA junto al modelo Ergo",
+          "date": "2026-12-01",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        },
+        {
+          "title": "Euskadi defiende una Inteligencia Artificial con control público, límites claros y supervisión humana",
+          "date": "2026-12-06",
+          "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/euskadi-defiende-lille-inteligencia-artificial-control-publico-limites-claros-y-supervision-humana/"
+        }
+      ]
     }
   ]
 }
