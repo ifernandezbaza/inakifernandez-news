@@ -1,0 +1,45 @@
+{
+  "editions": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "items": [
+        {
+          "title": "OpenAI lanza GPT-6.3 Astra, nuevo modelo insignia con modo persistente de hasta 24 horas y comprensión nativa de audio y vídeo",
+          "date": "2026-12-11",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "Nvidia mantendrá la propiedad de los sistemas de IA entregados a proveedores de nube regionales para controlar su uso y evitar desviaciones",
+          "date": "2026-12-11",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+        },
+        {
+          "title": "Meta restringirá el acceso de agentes de IA de terceros a WhatsApp a partir del 14 de diciembre, salvo en Europa, Brasil y Turquía",
+          "date": "2026-12-10",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        },
+        {
+          "title": "Más de 100 criptógrafos piden a OpenAI y Anthropic que permitan el acceso controlado a modelos de frontera para investigación en criptografía",
+          "date": "2026-12-11",
+          "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
+        },
+        {
+          "title": "El AI Security Institute del Reino Unido publica las primeras directrices técnicas voluntarias para el desarrollo seguro de IA de frontera",
+          "date": "2026-12-10",
+          "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+        },
+        {
+          "title": "OpenAI y Anthropic confirman debilidades en la criptografía de internet descubiertas por modelos no publicados y aceleran la migración a poscuántica",
+          "date": "2026-12-05",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "title": "La Comisión Europea mantiene la aplicación de las prohibiciones de IA para imágenes íntimas no consensuadas y material de abuso infantil desde el 2 de diciembre",
+          "date": "2026-12-08",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+        }
+      ]
+    }
+  ]
+}
