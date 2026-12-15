@@ -1,6 +1,10 @@
 {
   "updated": "2026-12-15",
-  "fx": { "usdEur": null, "date": null, "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml" },
+  "fx": {
+    "usdEur": null,
+    "date": null,
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
   "plans": [
     {
       "id": "claude-free",
@@ -18,9 +22,26 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://claude.com/pricing",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "0", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Sonnet", "Haiku"],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "Uso limitado cada 5 horas y cada semana." }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "0",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Sonnet",
+        "Haiku"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Uso limitado cada 5 horas y cada semana."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso",
@@ -53,11 +74,33 @@
       "officialUrl": "https://claude.com/pricing",
       "checkedAt": "2026-12-15",
       "prices": [
-        { "period": "month", "amount": "20", "currency": "USD", "vat": "unspecified", "note": "" },
-        { "period": "year", "amount": "200", "currency": "USD", "vat": "unspecified", "note": "facturado por adelantado" }
+        {
+          "period": "month",
+          "amount": "20",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        },
+        {
+          "period": "year",
+          "amount": "200",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "facturado por adelantado"
+        }
       ],
-      "models": ["Opus", "Sonnet", "Haiku"],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "Más uso que Free, sin cifra de mensajes." }],
+      "models": [
+        "Opus",
+        "Sonnet",
+        "Haiku"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Más uso que Free, sin cifra de mensajes."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso",
@@ -89,9 +132,27 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://claude.com/pricing",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "100", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Opus", "Sonnet", "Haiku"],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "5 veces el uso de Pro." }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "100",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Opus",
+        "Sonnet",
+        "Haiku"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "5 veces el uso de Pro."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso respecto a Pro",
@@ -123,9 +184,27 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://claude.com/pricing",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "200", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Opus", "Sonnet", "Haiku"],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "10 veces el uso semanal de Pro." }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "200",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Opus",
+        "Sonnet",
+        "Haiku"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "10 veces el uso semanal de Pro."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso semanal respecto a Pro",
@@ -176,6 +255,54 @@
       ]
     },
     {
+      "id": "gemini-free",
+      "providerId": "google",
+      "provider": "Google",
+      "product": "Gemini",
+      "name": "Free",
+      "slug": "gemini-free",
+      "audience": "consumer",
+      "category": "free",
+      "summary": "Opción gratuita de Gemini. 0 € al mes. Los límites de uso no figuran como cifra en la página de suscripciones.",
+      "summaryEn": "Gemini's free option. €0 a month. Usage limits are not published as a figure on the subscriptions page.",
+      "billingNote": "0 € al mes.",
+      "billingNoteEn": "€0 a month.",
+      "regionNote": "El precio de la página oficial puede variar según el país.",
+      "officialUrl": "https://gemini.google/subscriptions/",
+      "checkedAt": "2026-12-15",
+      "prices": [
+        {
+          "period": "month",
+          "amount": "0",
+          "currency": "EUR",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Uso gratuito. Sin cifra publicada."
+        }
+      ],
+      "limits": [
+        {
+          "metric": "Uso",
+          "metricEn": "Use",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "model": "",
+          "quotaType": "variable",
+          "conditions": "Plan de 0 €. La página no publica una cifra de mensajes o tokens.",
+          "conditionsEn": "€0 plan. The page does not publish a message or token figure.",
+          "verification": "unpublished"
+        }
+      ]
+    },
+    {
       "id": "gemini-plus",
       "providerId": "google",
       "provider": "Google",
@@ -191,9 +318,26 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "4.99", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Gemini 4 Hydrogen", "Gemini Omni Flash"],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "Omni Flash con acceso limitado." }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "4.99",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Gemini 4 Hydrogen",
+        "Gemini Omni Flash"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Omni Flash con acceso limitado."
+        }
+      ],
       "limits": [
         {
           "metric": "Acceso a Gemini Omni Flash",
@@ -225,9 +369,26 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "19.99", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Gemini 4 Neon", "Gemini Omni Flash"],
-      "capabilities": [{ "capability": "text", "status": "included", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "19.99",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Gemini 4 Neon",
+        "Gemini Omni Flash"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": ""
+        }
+      ],
       "limits": []
     },
     {
@@ -246,9 +407,27 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "99.99", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Gemini 4 Carbon", "Gemini 4 Neon", "Gemini Omni Flash"],
-      "capabilities": [{ "capability": "text", "status": "included", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "99.99",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Neon",
+        "Gemini Omni Flash"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": ""
+        }
+      ],
       "limits": []
     },
     {
@@ -267,9 +446,27 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "199.99", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["Gemini 4 Carbon", "Gemini 4 Neon", "Gemini Omni Flash"],
-      "capabilities": [{ "capability": "text", "status": "included", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "199.99",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Neon",
+        "Gemini Omni Flash"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": ""
+        }
+      ],
       "limits": []
     },
     {
@@ -289,11 +486,29 @@
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
       "prices": [
-        { "period": "year", "amount": "20", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual" },
-        { "period": "month", "amount": "25", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes" }
+        {
+          "period": "year",
+          "amount": "20",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes, facturación anual"
+        },
+        {
+          "period": "month",
+          "amount": "25",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes"
+        }
       ],
       "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Plan de equipo." }],
+      "capabilities": [
+        {
+          "capability": "collaboration",
+          "status": "included",
+          "note": "Plan de equipo."
+        }
+      ],
       "limits": []
     },
     {
@@ -313,11 +528,29 @@
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
       "prices": [
-        { "period": "year", "amount": "100", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual" },
-        { "period": "month", "amount": "125", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes" }
+        {
+          "period": "year",
+          "amount": "100",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes, facturación anual"
+        },
+        {
+          "period": "month",
+          "amount": "125",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes"
+        }
       ],
       "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Plan de equipo." }],
+      "capabilities": [
+        {
+          "capability": "collaboration",
+          "status": "included",
+          "note": "Plan de equipo."
+        }
+      ],
       "limits": []
     },
     {
@@ -337,11 +570,29 @@
       "officialUrl": "https://gemini.google/subscriptions/",
       "checkedAt": "2026-12-15",
       "prices": [
-        { "period": "year", "amount": "30", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual" },
-        { "period": "month", "amount": "35", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes" }
+        {
+          "period": "year",
+          "amount": "30",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes, facturación anual"
+        },
+        {
+          "period": "month",
+          "amount": "35",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes"
+        }
       ],
       "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Administración de empresa. El detalle de SSO no consta en la página consultada." }],
+      "capabilities": [
+        {
+          "capability": "collaboration",
+          "status": "included",
+          "note": "Administración de empresa. El detalle de SSO no consta en la página consultada."
+        }
+      ],
       "limits": []
     },
     {
@@ -379,116 +630,6 @@
       ]
     },
     {
-      "id": "copilot-standard",
-      "providerId": "microsoft",
-      "provider": "Microsoft",
-      "product": "Copilot",
-      "name": "Microsoft 365 Business Standard con Copilot",
-      "slug": "copilot-standard",
-      "audience": "consumer",
-      "category": "team",
-      "summary": "23,50 USD por usuario al mes, en suscripción anual.",
-      "summaryEn": "23.50 USD per user a month, on an annual subscription.",
-      "billingNote": "Por usuario. Suscripción anual que se renueva sola. No se publica en esa página un precio mensual suelto.",
-      "billingNoteEn": "Per user. Annual subscription that auto-renews. That page does not publish a separate monthly price.",
-      "regionNote": "Precio de la página de empresa consultada, en USD.",
-      "officialUrl": "https://www.microsoft.com/en-us/copilot/pricing/business",
-      "checkedAt": "2026-12-15",
-      "prices": [{ "period": "year", "amount": "23.50", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual" }],
-      "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Plan de Microsoft 365 para negocio." }],
-      "limits": []
-    },
-    {
-      "id": "copilot-premium",
-      "providerId": "microsoft",
-      "provider": "Microsoft",
-      "product": "Copilot",
-      "name": "Microsoft 365 Business Premium con Copilot",
-      "slug": "copilot-premium",
-      "audience": "consumer",
-      "category": "team",
-      "summary": "32 USD por usuario al mes, en suscripción anual.",
-      "summaryEn": "32 USD per user a month, on an annual subscription.",
-      "billingNote": "Por usuario. Suscripción anual que se renueva sola.",
-      "billingNoteEn": "Per user. Annual subscription that auto-renews.",
-      "regionNote": "Precio de la página de empresa consultada, en USD.",
-      "officialUrl": "https://www.microsoft.com/en-us/copilot/pricing/business",
-      "checkedAt": "2026-12-15",
-      "prices": [{ "period": "year", "amount": "32", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual" }],
-      "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Plan de Microsoft 365 para negocio." }],
-      "limits": []
-    },
-    {
-      "id": "copilot-business",
-      "providerId": "microsoft",
-      "provider": "Microsoft",
-      "product": "Copilot",
-      "name": "Microsoft 365 Copilot Business",
-      "slug": "copilot-business",
-      "audience": "consumer",
-      "category": "team",
-      "summary": "Desde 18 USD por usuario al mes, en suscripción anual. La página indicaba antes un desde 21 USD.",
-      "summaryEn": "From 18 USD per user a month, on an annual subscription. The page previously showed from 21 USD.",
-      "billingNote": "Por usuario. Precio «desde». Suscripción anual.",
-      "billingNoteEn": "Per user. A from-price. Annual subscription.",
-      "regionNote": "Precio de la página de empresa consultada, en USD.",
-      "officialUrl": "https://www.microsoft.com/en-us/copilot/pricing/business",
-      "checkedAt": "2026-12-15",
-      "prices": [{ "period": "year", "amount": "18", "currency": "USD", "vat": "unspecified", "note": "desde, por usuario al mes, facturación anual" }],
-      "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "" }],
-      "limits": [
-        {
-          "metric": "Crédito de Copilot",
-          "metricEn": "Copilot credit",
-          "value": "10",
-          "unit": "USD",
-          "period": "oferta limitada",
-          "model": "",
-          "quotaType": "credits",
-          "conditions": "La página anuncia 10 USD de uso de crédito de Copilot en una oferta limitada. No es el cupo contractual del plan.",
-          "conditionsEn": "The page announces 10 USD of Copilot credit usage in a limited offer. It is not the plan's contractual allowance.",
-          "verification": "verified"
-        }
-      ]
-    },
-    {
-      "id": "copilot-api",
-      "providerId": "microsoft",
-      "provider": "Microsoft",
-      "product": "Copilot",
-      "name": "API",
-      "slug": "copilot-api",
-      "audience": "api",
-      "category": "enterprise",
-      "summary": "Ficha de API, separada de las licencias de Microsoft 365. La página de negocio consultada no publica precio por token.",
-      "summaryEn": "API card, separate from Microsoft 365 licences. The business page consulted publishes no per-token price.",
-      "billingNote": "Precio de API no publicado en la página de negocio consultada.",
-      "billingNoteEn": "API price not published on the business page consulted.",
-      "regionNote": "El precio de API de Microsoft depende del producto concreto.",
-      "officialUrl": "https://www.microsoft.com/en-us/copilot/pricing/business",
-      "checkedAt": "2026-12-15",
-      "prices": [],
-      "models": [],
-      "capabilities": [],
-      "limits": [
-        {
-          "metric": "Precio por token",
-          "metricEn": "Price per token",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "model": "",
-          "quotaType": "other",
-          "conditions": "No publicado oficialmente en la página consultada.",
-          "conditionsEn": "Not officially published on the page consulted.",
-          "verification": "unpublished"
-        }
-      ]
-    },
-    {
       "id": "chatgpt-free",
       "providerId": "openai",
       "provider": "OpenAI",
@@ -504,15 +645,49 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://chatgpt.com/pricing/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "0", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["GPT-6"],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "0",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "GPT-6"
+      ],
       "capabilities": [
-        { "capability": "text", "status": "included", "note": "Unlimited text chats with GPT-6." },
-        { "capability": "documents", "status": "limited", "note": "Limited messages with uploads." },
-        { "capability": "images", "status": "limited", "note": "Limited image creation." },
-        { "capability": "audio", "status": "limited", "note": "Limited voice chats." },
-        { "capability": "research", "status": "limited", "note": "Limited deep research." },
-        { "capability": "code", "status": "limited", "note": "Limited Codex access on desktop." }
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Unlimited text chats with GPT-6."
+        },
+        {
+          "capability": "documents",
+          "status": "limited",
+          "note": "Limited messages with uploads."
+        },
+        {
+          "capability": "images",
+          "status": "limited",
+          "note": "Limited image creation."
+        },
+        {
+          "capability": "audio",
+          "status": "limited",
+          "note": "Limited voice chats."
+        },
+        {
+          "capability": "research",
+          "status": "limited",
+          "note": "Limited deep research."
+        },
+        {
+          "capability": "code",
+          "status": "limited",
+          "note": "Limited Codex access on desktop."
+        }
       ],
       "limits": [
         {
@@ -557,13 +732,37 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://chatgpt.com/pricing/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "8", "currency": "USD", "vat": "unspecified", "note": "puede incluir anuncios" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "8",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "puede incluir anuncios"
+        }
+      ],
       "models": [],
       "capabilities": [
-        { "capability": "text", "status": "limited", "note": "More messages with tools." },
-        { "capability": "documents", "status": "limited", "note": "More uploads." },
-        { "capability": "images", "status": "limited", "note": "More image creation." },
-        { "capability": "audio", "status": "limited", "note": "More voice chats." }
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "More messages with tools."
+        },
+        {
+          "capability": "documents",
+          "status": "limited",
+          "note": "More uploads."
+        },
+        {
+          "capability": "images",
+          "status": "limited",
+          "note": "More image creation."
+        },
+        {
+          "capability": "audio",
+          "status": "limited",
+          "note": "More voice chats."
+        }
       ],
       "limits": [
         {
@@ -596,15 +795,49 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://chatgpt.com/pricing/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "20", "currency": "USD", "vat": "unspecified", "note": "" }],
-      "models": ["GPT-6.3"],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "20",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [
+        "GPT-6.3"
+      ],
       "capabilities": [
-        { "capability": "text", "status": "limited", "note": "Expanded messages. Limits apply." },
-        { "capability": "documents", "status": "limited", "note": "Expanded uploads." },
-        { "capability": "images", "status": "limited", "note": "More complex image creation." },
-        { "capability": "research", "status": "limited", "note": "Expanded deep research." },
-        { "capability": "code", "status": "limited", "note": "Expanded Codex on desktop, web and mobile." },
-        { "capability": "agents", "status": "limited", "note": "Agentic actions across apps and files." }
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Expanded messages. Limits apply."
+        },
+        {
+          "capability": "documents",
+          "status": "limited",
+          "note": "Expanded uploads."
+        },
+        {
+          "capability": "images",
+          "status": "limited",
+          "note": "More complex image creation."
+        },
+        {
+          "capability": "research",
+          "status": "limited",
+          "note": "Expanded deep research."
+        },
+        {
+          "capability": "code",
+          "status": "limited",
+          "note": "Expanded Codex on desktop, web and mobile."
+        },
+        {
+          "capability": "agents",
+          "status": "limited",
+          "note": "Agentic actions across apps and files."
+        }
       ],
       "limits": [
         {
@@ -637,13 +870,37 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://chatgpt.com/pricing/",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "100", "currency": "USD", "vat": "unspecified", "note": "desde" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "100",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "desde"
+        }
+      ],
       "models": [],
       "capabilities": [
-        { "capability": "text", "status": "limited", "note": "More weekly usage than Plus." },
-        { "capability": "images", "status": "limited", "note": "Faster image creation." },
-        { "capability": "research", "status": "limited", "note": "Maximum deep research." },
-        { "capability": "code", "status": "limited", "note": "Longer Codex sessions." }
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "More weekly usage than Plus."
+        },
+        {
+          "capability": "images",
+          "status": "limited",
+          "note": "Faster image creation."
+        },
+        {
+          "capability": "research",
+          "status": "limited",
+          "note": "Maximum deep research."
+        },
+        {
+          "capability": "code",
+          "status": "limited",
+          "note": "Longer Codex sessions."
+        }
       ],
       "limits": [
         {
@@ -689,11 +946,29 @@
       "officialUrl": "https://chatgpt.com/pricing/",
       "checkedAt": "2026-12-15",
       "prices": [
-        { "period": "month", "amount": "25", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes" },
-        { "period": "year", "amount": "20", "currency": "USD", "vat": "unspecified", "note": "por usuario al mes, facturación anual, desde 2 usuarios" }
+        {
+          "period": "month",
+          "amount": "25",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes"
+        },
+        {
+          "period": "year",
+          "amount": "20",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": "por usuario al mes, facturación anual, desde 2 usuarios"
+        }
       ],
       "models": [],
-      "capabilities": [{ "capability": "collaboration", "status": "included", "note": "Plan de equipo." }],
+      "capabilities": [
+        {
+          "capability": "collaboration",
+          "status": "included",
+          "note": "Plan de equipo."
+        }
+      ],
       "limits": []
     },
     {
@@ -731,6 +1006,54 @@
       ]
     },
     {
+      "id": "grok-free",
+      "providerId": "xai",
+      "provider": "xAI",
+      "product": "Grok",
+      "name": "Free",
+      "slug": "grok-free",
+      "audience": "consumer",
+      "category": "free",
+      "summary": "Opción gratuita de Grok. 0 € al mes. Los límites de uso no figuran como cifra en la página del producto.",
+      "summaryEn": "Grok's free option. €0 a month. Usage limits are not published as a figure on the product page.",
+      "billingNote": "0 € al mes.",
+      "billingNoteEn": "€0 a month.",
+      "regionNote": "El precio de la página oficial puede variar según el país.",
+      "officialUrl": "https://grok.com/product/grok",
+      "checkedAt": "2026-12-15",
+      "prices": [
+        {
+          "period": "month",
+          "amount": "0",
+          "currency": "EUR",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
+      "models": [],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Uso gratuito. Sin cifra publicada."
+        }
+      ],
+      "limits": [
+        {
+          "metric": "Uso",
+          "metricEn": "Use",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "model": "",
+          "quotaType": "variable",
+          "conditions": "Plan de 0 €. La página no publica una cifra de mensajes o tokens.",
+          "conditionsEn": "€0 plan. The page does not publish a message or token figure.",
+          "verification": "unpublished"
+        }
+      ]
+    },
+    {
       "id": "grok-plus",
       "providerId": "xai",
       "provider": "xAI",
@@ -746,12 +1069,32 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://grok.com/product/grok",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "8", "currency": "USD", "vat": "unspecified", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "8",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
       "models": [],
       "capabilities": [
-        { "capability": "text", "status": "included", "note": "Grok Chat." },
-        { "capability": "code", "status": "included", "note": "Grok Build." },
-        { "capability": "integrations", "status": "limited", "note": "Acceso a la API de Grok. El precio de la API va en otra ficha." }
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Grok Chat."
+        },
+        {
+          "capability": "code",
+          "status": "included",
+          "note": "Grok Build."
+        },
+        {
+          "capability": "integrations",
+          "status": "limited",
+          "note": "Acceso a la API de Grok. El precio de la API va en otra ficha."
+        }
       ],
       "limits": [
         {
@@ -784,14 +1127,42 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://grok.com/product/grok",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "30", "currency": "USD", "vat": "unspecified", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "30",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
       "models": [],
       "capabilities": [
-        { "capability": "images", "status": "included", "note": "Imágenes." },
-        { "capability": "video", "status": "included", "note": "Vídeo." },
-        { "capability": "code", "status": "included", "note": "Código, revisión y alojamiento." },
-        { "capability": "agents", "status": "included", "note": "Agentes en la nube." },
-        { "capability": "automations", "status": "included", "note": "Automatizaciones." }
+        {
+          "capability": "images",
+          "status": "included",
+          "note": "Imágenes."
+        },
+        {
+          "capability": "video",
+          "status": "included",
+          "note": "Vídeo."
+        },
+        {
+          "capability": "code",
+          "status": "included",
+          "note": "Código, revisión y alojamiento."
+        },
+        {
+          "capability": "agents",
+          "status": "included",
+          "note": "Agentes en la nube."
+        },
+        {
+          "capability": "automations",
+          "status": "included",
+          "note": "Automatizaciones."
+        }
       ],
       "limits": [
         {
@@ -824,9 +1195,23 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://grok.com/product/grok",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "100", "currency": "USD", "vat": "unspecified", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "100",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
       "models": [],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "Límites de uso más altos." }],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Límites de uso más altos."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso respecto a Plus",
@@ -858,9 +1243,23 @@
       "regionNote": "El precio de la página oficial puede variar según el país.",
       "officialUrl": "https://grok.com/product/grok",
       "checkedAt": "2026-12-15",
-      "prices": [{ "period": "month", "amount": "200", "currency": "USD", "vat": "unspecified", "note": "" }],
+      "prices": [
+        {
+          "period": "month",
+          "amount": "200",
+          "currency": "USD",
+          "vat": "unspecified",
+          "note": ""
+        }
+      ],
       "models": [],
-      "capabilities": [{ "capability": "text", "status": "limited", "note": "Los límites de uso más altos." }],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "limited",
+          "note": "Los límites de uso más altos."
+        }
+      ],
       "limits": [
         {
           "metric": "Uso respecto a Plus",
