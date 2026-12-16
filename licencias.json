@@ -323,7 +323,8 @@
           "model": "Claude Haiku 5.5",
           "input": "0,10 USD",
           "output": "0,50 USD",
-          "note": "hasta 100.000 tokens de entrada"
+          "note": "hasta 100.000 tokens de entrada",
+          "noteEn": "up to 100,000 input tokens"
         }
       ]
     },
@@ -845,13 +846,15 @@
           "model": "Gemini 3.8 Flash",
           "input": "0,75 USD",
           "output": "3,75 USD",
-          "note": "hasta el 31 de diciembre de 2026"
+          "note": "hasta el 31 de diciembre de 2026",
+          "noteEn": "through 31 December 2026"
         },
         {
           "model": "Gemini 3.6 Flash",
           "input": "0,75 USD",
           "output": "3,75 USD",
-          "note": "hasta el 31 de diciembre de 2026"
+          "note": "hasta el 31 de diciembre de 2026",
+          "noteEn": "through 31 December 2026"
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
@@ -863,25 +866,29 @@
           "model": "Gemini 3.1 Flash-Lite",
           "input": "0,25 USD",
           "output": "1,50 USD",
-          "note": "texto"
+          "note": "texto",
+          "noteEn": "text"
         },
         {
           "model": "Gemini 3.1 Pro Preview",
           "input": "2 USD",
           "output": "12 USD",
-          "note": "prompts de hasta 200.000 tokens"
+          "note": "prompts de hasta 200.000 tokens",
+          "noteEn": "prompts up to 200,000 tokens"
         },
         {
           "model": "Gemini 3 Flash Preview",
           "input": "0,50 USD",
           "output": "3 USD",
-          "note": "texto"
+          "note": "texto",
+          "noteEn": "text"
         },
         {
           "model": "Gemini 2.5 Flash-Lite",
           "input": "0,10 USD",
           "output": "0,40 USD",
-          "note": "texto"
+          "note": "texto",
+          "noteEn": "text"
         }
       ]
     },
@@ -1312,25 +1319,29 @@
           "model": "gpt-6.3-astra",
           "input": "8 USD",
           "output": "40 USD",
-          "note": "hasta 272.000 tokens de entrada"
+          "note": "hasta 272.000 tokens de entrada",
+          "noteEn": "up to 272,000 input tokens"
         },
         {
           "model": "gpt-6.2-sol",
           "input": "2 USD",
           "output": "10 USD",
-          "note": "hasta 272.000 tokens de entrada"
+          "note": "hasta 272.000 tokens de entrada",
+          "noteEn": "up to 272,000 input tokens"
         },
         {
           "model": "gpt-6.1-terra",
           "input": "1 USD",
           "output": "5 USD",
-          "note": "hasta 272.000 tokens de entrada"
+          "note": "hasta 272.000 tokens de entrada",
+          "noteEn": "up to 272,000 input tokens"
         },
         {
           "model": "gpt-6-luna",
           "input": "0,10 USD",
           "output": "0,50 USD",
-          "note": "hasta 272.000 tokens de entrada"
+          "note": "hasta 272.000 tokens de entrada",
+          "noteEn": "up to 272,000 input tokens"
         }
       ]
     },
@@ -1650,7 +1661,8 @@
           "model": "Grok 4.7",
           "input": "2 USD",
           "output": "6 USD",
-          "note": "contexto de 500.000 tokens"
+          "note": "contexto de 500.000 tokens",
+          "noteEn": "500,000 token context"
         }
       ]
     }
