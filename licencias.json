@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "fx": {
     "usdEur": null,
     "date": null,
@@ -229,28 +229,101 @@
       "slug": "claude-api",
       "audience": "api",
       "category": "professional",
-      "summary": "Ficha de API, separada de los planes de persona. El precio por token no consta en la página de suscripción consultada.",
-      "summaryEn": "API card, separate from personal plans. Token prices were not on the subscription page consulted.",
-      "billingNote": "Precio de API no publicado en la página de planes consultada.",
-      "billingNoteEn": "API price not published on the plans page consulted.",
+      "summary": "Tarifa estándar en USD por millón de tokens. Entrada y salida, según el modelo publicado por Anthropic.",
+      "summaryEn": "Standard rate in USD per million tokens. Input and output, by the model Anthropic publishes.",
+      "billingNote": "USD por millón de tokens. Comprobado en la página oficial de precios de la API el 17 de diciembre de 2026.",
+      "billingNoteEn": "USD per million tokens. Checked on the official API pricing page on 17 December 2026.",
       "regionNote": "Consultar la documentación oficial de la API.",
-      "officialUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-12-15",
+      "officialUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checkedAt": "2026-12-17",
       "prices": [],
-      "models": [],
-      "capabilities": [],
+      "models": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5",
+        "Claude Sonnet 5.5",
+        "Claude Haiku 5.5"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Precio por tokens de entrada y de salida."
+        }
+      ],
       "limits": [
         {
-          "metric": "Precio por token",
-          "metricEn": "Price per token",
-          "value": null,
-          "unit": "",
+          "metric": "Claude Fable 5.2: entrada",
+          "metricEn": "Claude Fable 5.2: input",
+          "value": "8",
+          "unit": "USD / 1M",
           "period": "",
-          "model": "",
+          "model": "Claude Fable 5.2",
           "quotaType": "other",
-          "conditions": "No publicado oficialmente en la página de suscripción consultada.",
-          "conditionsEn": "Not officially published on the subscription page consulted.",
-          "verification": "unpublished"
+          "conditions": "Salida 40 USD por millón de tokens.",
+          "conditionsEn": "Output 40 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Claude Opus 5.5: entrada",
+          "metricEn": "Claude Opus 5.5: input",
+          "value": "4",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Claude Opus 5.5",
+          "quotaType": "other",
+          "conditions": "Salida 20 USD por millón de tokens.",
+          "conditionsEn": "Output 20 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Claude Sonnet 5.5: entrada",
+          "metricEn": "Claude Sonnet 5.5: input",
+          "value": "2",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Claude Sonnet 5.5",
+          "quotaType": "other",
+          "conditions": "Salida 10 USD por millón de tokens.",
+          "conditionsEn": "Output 10 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Claude Haiku 5.5: entrada",
+          "metricEn": "Claude Haiku 5.5: input",
+          "value": "0,10",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Claude Haiku 5.5",
+          "quotaType": "other",
+          "conditions": "Salida 0,50 USD por millón de tokens. hasta 100.000 tokens de entrada.",
+          "conditionsEn": "Output 0,50 USD per million tokens. hasta 100.000 tokens de entrada.",
+          "verification": "verified"
+        }
+      ],
+      "tokenRates": [
+        {
+          "model": "Claude Fable 5.2",
+          "input": "8 USD",
+          "output": "40 USD",
+          "note": ""
+        },
+        {
+          "model": "Claude Opus 5.5",
+          "input": "4 USD",
+          "output": "20 USD",
+          "note": ""
+        },
+        {
+          "model": "Claude Sonnet 5.5",
+          "input": "2 USD",
+          "output": "10 USD",
+          "note": ""
+        },
+        {
+          "model": "Claude Haiku 5.5",
+          "input": "0,10 USD",
+          "output": "0,50 USD",
+          "note": "hasta 100.000 tokens de entrada"
         }
       ]
     },
@@ -604,28 +677,211 @@
       "slug": "gemini-api",
       "audience": "api",
       "category": "professional",
-      "summary": "Ficha de API, separada de las suscripciones de Gemini. El precio por token no consta en la página de suscripción consultada.",
-      "summaryEn": "API card, separate from Gemini subscriptions. Token prices were not on the subscription page consulted.",
-      "billingNote": "Precio de API no publicado en la página de suscripciones consultada.",
-      "billingNoteEn": "API price not published on the subscriptions page consulted.",
+      "summary": "Tarifa estándar de pago en USD por millón de tokens de texto. No incluye voz, imagen ni embeddings.",
+      "summaryEn": "Paid standard rate in USD per million text tokens. Voice, image and embeddings are not included.",
+      "billingNote": "USD por millón de tokens. Comprobado en la página oficial de precios de la API el 17 de diciembre de 2026.",
+      "billingNoteEn": "USD per million tokens. Checked on the official API pricing page on 17 December 2026.",
       "regionNote": "Consultar la documentación oficial de la API.",
       "officialUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "prices": [],
-      "models": [],
-      "capabilities": [],
+      "models": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Neon",
+        "Gemini 4 Hydrogen",
+        "Gemini 3.8 Flash",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 2.5 Flash-Lite"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Precio por tokens de entrada y de salida."
+        }
+      ],
       "limits": [
         {
-          "metric": "Precio por token",
-          "metricEn": "Price per token",
-          "value": null,
-          "unit": "",
+          "metric": "Gemini 4 Carbon: entrada",
+          "metricEn": "Gemini 4 Carbon: input",
+          "value": "4",
+          "unit": "USD / 1M",
           "period": "",
-          "model": "",
+          "model": "Gemini 4 Carbon",
           "quotaType": "other",
-          "conditions": "No publicado en la página de suscripciones. La ficha apunta a la documentación de la API.",
-          "conditionsEn": "Not published on the subscriptions page. The card points to the API documentation.",
-          "verification": "unpublished"
+          "conditions": "Salida 20 USD por millón de tokens.",
+          "conditionsEn": "Output 20 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 4 Neon: entrada",
+          "metricEn": "Gemini 4 Neon: input",
+          "value": "3",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 4 Neon",
+          "quotaType": "other",
+          "conditions": "Salida 15 USD por millón de tokens.",
+          "conditionsEn": "Output 15 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 4 Hydrogen: entrada",
+          "metricEn": "Gemini 4 Hydrogen: input",
+          "value": "1,50",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 4 Hydrogen",
+          "quotaType": "other",
+          "conditions": "Salida 7,50 USD por millón de tokens.",
+          "conditionsEn": "Output 7,50 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3.8 Flash: entrada",
+          "metricEn": "Gemini 3.8 Flash: input",
+          "value": "0,75",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3.8 Flash",
+          "quotaType": "other",
+          "conditions": "Salida 3,75 USD por millón de tokens. hasta el 31 de diciembre de 2026.",
+          "conditionsEn": "Output 3,75 USD per million tokens. hasta el 31 de diciembre de 2026.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3.6 Flash: entrada",
+          "metricEn": "Gemini 3.6 Flash: input",
+          "value": "0,75",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3.6 Flash",
+          "quotaType": "other",
+          "conditions": "Salida 3,75 USD por millón de tokens. hasta el 31 de diciembre de 2026.",
+          "conditionsEn": "Output 3,75 USD per million tokens. hasta el 31 de diciembre de 2026.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3.5 Flash-Lite: entrada",
+          "metricEn": "Gemini 3.5 Flash-Lite: input",
+          "value": "0,30",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3.5 Flash-Lite",
+          "quotaType": "other",
+          "conditions": "Salida 2,50 USD por millón de tokens.",
+          "conditionsEn": "Output 2,50 USD per million tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3.1 Flash-Lite: entrada",
+          "metricEn": "Gemini 3.1 Flash-Lite: input",
+          "value": "0,25",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3.1 Flash-Lite",
+          "quotaType": "other",
+          "conditions": "Salida 1,50 USD por millón de tokens. texto.",
+          "conditionsEn": "Output 1,50 USD per million tokens. texto.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3.1 Pro Preview: entrada",
+          "metricEn": "Gemini 3.1 Pro Preview: input",
+          "value": "2",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3.1 Pro Preview",
+          "quotaType": "other",
+          "conditions": "Salida 12 USD por millón de tokens. prompts de hasta 200.000 tokens.",
+          "conditionsEn": "Output 12 USD per million tokens. prompts de hasta 200.000 tokens.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 3 Flash Preview: entrada",
+          "metricEn": "Gemini 3 Flash Preview: input",
+          "value": "0,50",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 3 Flash Preview",
+          "quotaType": "other",
+          "conditions": "Salida 3 USD por millón de tokens. texto.",
+          "conditionsEn": "Output 3 USD per million tokens. texto.",
+          "verification": "verified"
+        },
+        {
+          "metric": "Gemini 2.5 Flash-Lite: entrada",
+          "metricEn": "Gemini 2.5 Flash-Lite: input",
+          "value": "0,10",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "Gemini 2.5 Flash-Lite",
+          "quotaType": "other",
+          "conditions": "Salida 0,40 USD por millón de tokens. texto.",
+          "conditionsEn": "Output 0,40 USD per million tokens. texto.",
+          "verification": "verified"
+        }
+      ],
+      "tokenRates": [
+        {
+          "model": "Gemini 4 Carbon",
+          "input": "4 USD",
+          "output": "20 USD",
+          "note": ""
+        },
+        {
+          "model": "Gemini 4 Neon",
+          "input": "3 USD",
+          "output": "15 USD",
+          "note": ""
+        },
+        {
+          "model": "Gemini 4 Hydrogen",
+          "input": "1,50 USD",
+          "output": "7,50 USD",
+          "note": ""
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "input": "0,75 USD",
+          "output": "3,75 USD",
+          "note": "hasta el 31 de diciembre de 2026"
+        },
+        {
+          "model": "Gemini 3.6 Flash",
+          "input": "0,75 USD",
+          "output": "3,75 USD",
+          "note": "hasta el 31 de diciembre de 2026"
+        },
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "input": "0,30 USD",
+          "output": "2,50 USD",
+          "note": ""
+        },
+        {
+          "model": "Gemini 3.1 Flash-Lite",
+          "input": "0,25 USD",
+          "output": "1,50 USD",
+          "note": "texto"
+        },
+        {
+          "model": "Gemini 3.1 Pro Preview",
+          "input": "2 USD",
+          "output": "12 USD",
+          "note": "prompts de hasta 200.000 tokens"
+        },
+        {
+          "model": "Gemini 3 Flash Preview",
+          "input": "0,50 USD",
+          "output": "3 USD",
+          "note": "texto"
+        },
+        {
+          "model": "Gemini 2.5 Flash-Lite",
+          "input": "0,10 USD",
+          "output": "0,40 USD",
+          "note": "texto"
         }
       ]
     },
@@ -980,28 +1236,101 @@
       "slug": "openai-api",
       "audience": "api",
       "category": "professional",
-      "summary": "Ficha de API, separada de ChatGPT. El precio por token no consta en la página de suscripción consultada.",
-      "summaryEn": "API card, separate from ChatGPT. Token prices were not on the subscription page consulted.",
-      "billingNote": "Precio de API no publicado en chatgpt.com/pricing.",
-      "billingNoteEn": "API price not published on chatgpt.com/pricing.",
+      "summary": "Tarifa estándar en USD por millón de tokens, para contextos de hasta 272.000 tokens de entrada.",
+      "summaryEn": "Standard rate in USD per million tokens, for contexts up to 272,000 input tokens.",
+      "billingNote": "USD por millón de tokens. Comprobado en la página oficial de precios de la API el 17 de diciembre de 2026.",
+      "billingNoteEn": "USD per million tokens. Checked on the official API pricing page on 17 December 2026.",
       "regionNote": "Consultar la documentación oficial de la API.",
-      "officialUrl": "https://platform.openai.com/docs/pricing",
-      "checkedAt": "2026-12-15",
+      "officialUrl": "https://developers.openai.com/api/docs/pricing",
+      "checkedAt": "2026-12-17",
       "prices": [],
-      "models": [],
-      "capabilities": [],
+      "models": [
+        "gpt-6.3-astra",
+        "gpt-6.2-sol",
+        "gpt-6.1-terra",
+        "gpt-6-luna"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Precio por tokens de entrada y de salida."
+        }
+      ],
       "limits": [
         {
-          "metric": "Precio por token",
-          "metricEn": "Price per token",
-          "value": null,
-          "unit": "",
+          "metric": "gpt-6.3-astra: entrada",
+          "metricEn": "gpt-6.3-astra: input",
+          "value": "8",
+          "unit": "USD / 1M",
           "period": "",
-          "model": "",
-          "quotaType": "input_tokens",
-          "conditions": "No publicado en la página de suscripción. No se copia aquí un precio de otra fuente.",
-          "conditionsEn": "Not published on the subscription page. No price from another source is copied here.",
-          "verification": "unpublished"
+          "model": "gpt-6.3-astra",
+          "quotaType": "other",
+          "conditions": "Salida 40 USD por millón de tokens. hasta 272.000 tokens de entrada.",
+          "conditionsEn": "Output 40 USD per million tokens. hasta 272.000 tokens de entrada.",
+          "verification": "verified"
+        },
+        {
+          "metric": "gpt-6.2-sol: entrada",
+          "metricEn": "gpt-6.2-sol: input",
+          "value": "2",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "gpt-6.2-sol",
+          "quotaType": "other",
+          "conditions": "Salida 10 USD por millón de tokens. hasta 272.000 tokens de entrada.",
+          "conditionsEn": "Output 10 USD per million tokens. hasta 272.000 tokens de entrada.",
+          "verification": "verified"
+        },
+        {
+          "metric": "gpt-6.1-terra: entrada",
+          "metricEn": "gpt-6.1-terra: input",
+          "value": "1",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "gpt-6.1-terra",
+          "quotaType": "other",
+          "conditions": "Salida 5 USD por millón de tokens. hasta 272.000 tokens de entrada.",
+          "conditionsEn": "Output 5 USD per million tokens. hasta 272.000 tokens de entrada.",
+          "verification": "verified"
+        },
+        {
+          "metric": "gpt-6-luna: entrada",
+          "metricEn": "gpt-6-luna: input",
+          "value": "0,10",
+          "unit": "USD / 1M",
+          "period": "",
+          "model": "gpt-6-luna",
+          "quotaType": "other",
+          "conditions": "Salida 0,50 USD por millón de tokens. hasta 272.000 tokens de entrada.",
+          "conditionsEn": "Output 0,50 USD per million tokens. hasta 272.000 tokens de entrada.",
+          "verification": "verified"
+        }
+      ],
+      "tokenRates": [
+        {
+          "model": "gpt-6.3-astra",
+          "input": "8 USD",
+          "output": "40 USD",
+          "note": "hasta 272.000 tokens de entrada"
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "input": "2 USD",
+          "output": "10 USD",
+          "note": "hasta 272.000 tokens de entrada"
+        },
+        {
+          "model": "gpt-6.1-terra",
+          "input": "1 USD",
+          "output": "5 USD",
+          "note": "hasta 272.000 tokens de entrada"
+        },
+        {
+          "model": "gpt-6-luna",
+          "input": "0,10 USD",
+          "output": "0,50 USD",
+          "note": "hasta 272.000 tokens de entrada"
         }
       ]
     },
@@ -1284,28 +1613,44 @@
       "slug": "grok-api",
       "audience": "api",
       "category": "professional",
-      "summary": "Ficha de API, separada de las suscripciones de Grok. La página de producto no publica el precio por token.",
-      "summaryEn": "API card, separate from Grok subscriptions. The product page does not publish a per-token price.",
-      "billingNote": "Precio de API no publicado en la página de producto consultada.",
-      "billingNoteEn": "API price not published on the product page consulted.",
+      "summary": "La página oficial de modelos publica el precio de texto de Grok 4.7. El resto de modelos no trae tarifa de tokens en esa página.",
+      "summaryEn": "The official models page publishes the text price of Grok 4.7. Other models have no token rate on that page.",
+      "billingNote": "USD por millón de tokens. Comprobado en la documentación oficial el 17 de diciembre de 2026.",
+      "billingNoteEn": "USD per million tokens. Checked on the official documentation on 17 December 2026.",
       "regionNote": "Consultar la documentación oficial de la API.",
-      "officialUrl": "https://docs.x.ai/docs/models",
-      "checkedAt": "2026-12-15",
+      "officialUrl": "https://docs.grok.com/developers/models",
+      "checkedAt": "2026-12-17",
       "prices": [],
-      "models": [],
-      "capabilities": [],
+      "models": [
+        "Grok 4.7"
+      ],
+      "capabilities": [
+        {
+          "capability": "text",
+          "status": "included",
+          "note": "Precio por tokens de entrada y de salida."
+        }
+      ],
       "limits": [
         {
-          "metric": "Precio por token",
-          "metricEn": "Price per token",
-          "value": null,
-          "unit": "",
+          "metric": "Grok 4.7: entrada",
+          "metricEn": "Grok 4.7: input",
+          "value": "2",
+          "unit": "USD / 1M",
           "period": "",
-          "model": "",
-          "quotaType": "input_tokens",
-          "conditions": "No publicado oficialmente en la página de producto consultada.",
-          "conditionsEn": "Not officially published on the product page consulted.",
-          "verification": "unpublished"
+          "model": "Grok 4.7",
+          "quotaType": "other",
+          "conditions": "Salida 6 USD por millón de tokens. contexto de 500.000 tokens.",
+          "conditionsEn": "Output 6 USD per million tokens. contexto de 500.000 tokens.",
+          "verification": "verified"
+        }
+      ],
+      "tokenRates": [
+        {
+          "model": "Grok 4.7",
+          "input": "2 USD",
+          "output": "6 USD",
+          "note": "contexto de 500.000 tokens"
         }
       ]
     }
